@@ -1,0 +1,6 @@
+# Toolchain used for development and CI. trybuild's .stderr snapshots depend on
+# the exact compiler output, so re-bless them whenever this changes.
+# The MSRV lives in `rust-version` in Cargo.toml.
+[toolchain]
+channel = "1.98.1"
+components = ["clippy", "rustfmt"]

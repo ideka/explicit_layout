@@ -1,0 +1,5 @@
+error: expected integer literal
+ --> tests/fail/bad_offset_literal.rs:5:14
+  |
+5 |     #[offset("x")]
+  |              ^^^

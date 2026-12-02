@@ -1,0 +1,5 @@
+error: use `#[explicit_layout(packed(N))]` instead
+ --> tests/fail/repr_packed.rs:4:8
+  |
+4 | #[repr(packed(2))]
+  |        ^^^^^^

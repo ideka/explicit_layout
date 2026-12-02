@@ -1,0 +1,5 @@
+error[E0080]: evaluation panicked: unaligned offset: 0x3
+ --> tests/fail/unaligned.rs:7:9
+  |
+7 |     pub b: u32,
+  |         ^ evaluation of `S::__padding1::{constant#0}` failed here

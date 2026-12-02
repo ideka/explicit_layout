@@ -1,0 +1,5 @@
+error: duplicate offset attribute
+ --> tests/fail/duplicate_offset_attr.rs:6:5
+  |
+6 |     #[offset(4)]
+  |     ^^^^^^^^^^^^

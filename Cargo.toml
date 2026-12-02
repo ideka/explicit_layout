@@ -1,0 +1,34 @@
+[package]
+name = "explicit_layout"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Attribute macro for #[repr(C)] structs with explicit field offsets"
+readme = "README.md"
+repository.workspace = true
+license.workspace = true
+keywords = ["ffi", "layout", "offset", "padding", "repr-c"]
+categories = ["development-tools::ffi", "no-std", "no-std::no-alloc", "rust-patterns"]
+include = ["src/**", "README.md", "LICENSE-*"]
+
+[dependencies]
+explicit_layout_macros = { path = "macros", version = "=0.1.0" }
+
+[dev-dependencies]
+trybuild = "1"
+
+[lints]
+workspace = true
+
+[workspace]
+members = ["macros"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+repository = "https://github.com/ideka/explicit_layout"
+license = "MIT OR Apache-2.0"
+
+[workspace.lints.clippy]
+pedantic = "warn"

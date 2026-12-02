@@ -1,0 +1,23 @@
+[package]
+name = "explicit_layout_macros"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Proc macro implementation for `explicit_layout`. Use that crate instead."
+repository.workspace = true
+license.workspace = true
+include = ["src/**", "LICENSE-*"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "3", features = ["full"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+explicit_layout = { path = ".." }

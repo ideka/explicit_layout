@@ -1,0 +1,5 @@
+error[E0080]: evaluation panicked: overlapping offset: 0x4
+ --> tests/fail/overlap.rs:7:9
+  |
+7 |     pub b: u32,
+  |         ^ evaluation of `S::__padding1::{constant#0}` failed here
